@@ -1,0 +1,12 @@
+item,value,notes
+revolver_limit,25000000,Senior secured revolving credit facility
+revolver_drawn_opening,8000000,Balance outstanding at week 0
+term_loan_balance,66000000,Term loan B outstanding
+sofr,0.0400,SOFR 30-day average 4.00% (FRED; Dec 17 2026)
+revolver_spread,0.0275,SOFR + 275 bps
+minimum_cash,5000000,Operating cash floor; revolver draws to stay above it
+ltm_ebitda,21000000,Last twelve months adjusted EBITDA
+ltm_interest_expense,6400000,Last twelve months cash interest
+max_net_leverage,4.00,Covenant: (total debt - cash) / LTM EBITDA must stay at or below
+min_interest_coverage,2.50,Covenant: LTM EBITDA / LTM interest must stay at or above
+min_liquidity,10000000,Covenant: cash + undrawn revolver must stay at or above
