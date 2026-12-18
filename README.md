@@ -1,5 +1,7 @@
 # 13-Week Cash Forecast & Debt Covenant Tracker
 
+**[Live app](https://treasury-13-week-cash-forecast.streamlit.app/)**: try your own stress test in the browser.
+
 A treasury model that rolls a company's cash forward 13 weeks. It draws or repays a revolver to hold a minimum cash floor and flags any week that would break a debt covenant. It has four stress scenarios and a Streamlit app where you can push collections and a surprise outflow to find the breaking point.
 
 ![13-week liquidity vs covenant](assets/liquidity_vs_covenant.svg)
