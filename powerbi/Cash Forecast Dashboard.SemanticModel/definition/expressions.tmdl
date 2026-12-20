@@ -1,0 +1,5 @@
+expression DataFolder = "\\Mac\Home\Downloads\treasury-13-week-cash-forecast\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 8acb97d7-dc55-4053-ac0b-7418d97ec1df
+
+	annotation PBI_ResultType = Text
+

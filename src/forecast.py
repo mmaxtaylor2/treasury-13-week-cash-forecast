@@ -23,7 +23,12 @@ def load_inputs(path=D):
     return banks, flows, terms
 
 
-def run_forecast(banks, flows, terms, collections_haircut=0.0, extra_outflow_week=None, extra_outflow=0.0):
+def run_forecast(banks, flows, terms, collections_haircut=0.0, extra_outflow_week=None, extra_outflow=0.0,
+                 collections_delay_weeks=0):
+    if collections_delay_weeks:
+        # Customers start paying N weeks late: each week receives what was due N weeks earlier
+        flows = flows.copy()
+        flows["customer_collections"] = flows.customer_collections.shift(collections_delay_weeks, fill_value=0)
     cash = banks.balance_usd.sum()
     drawn = terms.revolver_drawn_opening
     rate = terms.sofr + terms.revolver_spread
@@ -64,6 +69,8 @@ SCENARIOS = {
     "Collections slip 20%": {"collections_haircut": 0.20},
     "Stress: slip 20% + $8M earnout pulled into week 8": {"collections_haircut": 0.20, "extra_outflow_week": 8, "extra_outflow": 8_000_000},
     "Severe: slip 25% + $8M earnout in week 8": {"collections_haircut": 0.25, "extra_outflow_week": 8, "extra_outflow": 8_000_000},
+    "Customers pay 2 weeks late": {"collections_delay_weeks": 2},
+    "Pay 2 weeks late + $8M earnout in week 8": {"collections_delay_weeks": 2, "extra_outflow_week": 8, "extra_outflow": 8_000_000},
 }
 
 

@@ -1,0 +1,6 @@
+bank,account,currency,balance_local,balance_usd
+JPMorgan,Operating,USD,6200000,6200000.0
+JPMorgan,Payroll,USD,1100000,1100000.0
+Bank of America,Collections,USD,2400000,2400000.0
+Citi,Europe Ops,EUR,1500000,1620000.0
+Barclays,UK Ops,GBP,600000,762000.0

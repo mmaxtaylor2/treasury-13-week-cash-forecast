@@ -1,0 +1,28 @@
+{
+  "name": "Treasury",
+  "dataColors": [
+    "#1F3A5F",
+    "#8A99A8",
+    "#E07B39",
+    "#C0392B",
+    "#2E8B57",
+    "#5B7DB1"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1F3A5F",
+  "tableAccent": "#1F3A5F",
+  "textClasses": {
+    "title": {
+      "fontSize": 16,
+      "color": "#1F3A5F"
+    },
+    "label": {
+      "fontSize": 13,
+      "color": "#1F3A5F"
+    },
+    "callout": {
+      "fontSize": 28,
+      "color": "#1F3A5F"
+    }
+  }
+}

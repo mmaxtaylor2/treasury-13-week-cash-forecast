@@ -1,0 +1,92 @@
+scenario,week,liquidity,ending_cash,revolver_drawn,net_leverage,passes_lender_tests
+Base case,1,27991615.38,5000000.0,2008384.62,3.0,Yes
+Base case,2,29449008.35,5000000.0,550991.65,2.93,Yes
+Base case,3,28078293.12,5000000.0,1921706.88,3.0,Yes
+Base case,4,29345798.59,5000000.0,654201.41,2.94,Yes
+Base case,5,28324949.39,5000000.0,1675050.61,2.98,Yes
+Base case,6,27172775.05,5000000.0,2827224.95,3.04,Yes
+Base case,7,26029105.09,5000000.0,3970894.91,3.09,Yes
+Base case,8,27263950.56,5000000.0,2736049.44,3.04,Yes
+Base case,9,25660398.96,5000000.0,4339601.04,3.11,Yes
+Base case,10,27044765.82,5000000.0,2955234.18,3.05,Yes
+Base case,11,25880929.7,5000000.0,4119070.3,3.1,Yes
+Base case,12,27155582.83,5000000.0,2844417.17,3.04,Yes
+Base case,13,26101890.56,5000000.0,3898109.44,3.09,Yes
+Collections slip 20%,1,27371615.38,5000000.0,2628384.62,3.03,Yes
+Collections slip 20%,2,28258203.54,5000000.0,1741796.46,2.99,Yes
+Collections slip 20%,3,26285942.55,5000000.0,3714057.45,3.08,Yes
+Collections slip 20%,4,27011121.42,5000000.0,2988878.58,3.05,Yes
+Collections slip 20%,5,25347241.63,5000000.0,4652758.37,3.13,Yes
+Collections slip 20%,6,23641201.99,5000000.0,6358798.01,3.21,Yes
+Collections slip 20%,7,21912947.78,5000000.0,8087052.22,3.29,Yes
+Collections slip 20%,8,22612450.16,5000000.0,7387549.84,3.26,Yes
+Collections slip 20%,9,20372860.56,5000000.0,9627139.44,3.36,Yes
+Collections slip 20%,10,21190363.79,5000000.0,8809636.21,3.32,Yes
+Collections slip 20%,11,19428928.2,5000000.0,10571071.8,3.41,Yes
+Collections slip 20%,12,20155206.14,5000000.0,9844793.86,3.37,Yes
+Collections slip 20%,13,18442426.84,5000000.0,11557573.16,3.46,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,1,27371615.38,5000000.0,2628384.62,3.03,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,2,28258203.54,5000000.0,1741796.46,2.99,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,3,26285942.55,5000000.0,3714057.45,3.08,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,4,27011121.42,5000000.0,2988878.58,3.05,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,5,25347241.63,5000000.0,4652758.37,3.13,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,6,23641201.99,5000000.0,6358798.01,3.21,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,7,21912947.78,5000000.0,8087052.22,3.29,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,8,14612450.16,5000000.0,15387549.84,3.64,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,9,12362475.94,5000000.0,17637524.06,3.74,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,10,13169581.08,5000000.0,16830418.92,3.71,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,11,11397733.9,5000000.0,18602266.1,3.79,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,12,12113586.73,5000000.0,17886413.27,3.76,Yes
+Stress: slip 20% + $8M earnout pulled into week 8,13,10390368.79,5000000.0,19609631.21,3.84,Yes
+Severe: slip 25% + $8M earnout in week 8,1,27216615.38,5000000.0,2783384.62,3.04,Yes
+Severe: slip 25% + $8M earnout in week 8,2,27960502.34,5000000.0,2039497.66,3.0,Yes
+Severe: slip 25% + $8M earnout in week 8,3,25837854.91,5000000.0,4162145.09,3.1,Yes
+Severe: slip 25% + $8M earnout in week 8,4,26427452.13,5000000.0,3572547.87,3.07,Yes
+Severe: slip 25% + $8M earnout in week 8,5,24602814.69,5000000.0,5397185.31,3.16,Yes
+Severe: slip 25% + $8M earnout in week 8,6,22758308.72,5000000.0,7241691.28,3.25,Yes
+Severe: slip 25% + $8M earnout in week 8,7,20883908.45,5000000.0,9116091.55,3.34,Yes
+Severe: slip 25% + $8M earnout in week 8,8,13449575.06,5000000.0,16550424.94,3.69,Yes
+Severe: slip 25% + $8M earnout in week 8,9,11040591.34,5000000.0,18959408.66,3.81,Yes
+Severe: slip 25% + $8M earnout in week 8,10,11705980.57,5000000.0,18294019.43,3.78,Yes
+Severe: slip 25% + $8M earnout in week 8,11,9784733.52,5000000.0,20215266.48,3.87,No
+Severe: slip 25% + $8M earnout in week 8,12,10363492.55,5000000.0,19636507.45,3.84,Yes
+Severe: slip 25% + $8M earnout in week 8,13,8475502.86,5000000.0,21524497.14,3.93,No
+Customers pay 2 weeks late,1,24891615.38,5000000.0,5108384.62,3.15,Yes
+Customers pay 2 weeks late,2,23494984.31,5000000.0,6505015.69,3.21,Yes
+Customers pay 2 weeks late,3,22216540.3,5000000.0,7783459.7,3.28,Yes
+Customers pay 2 weeks late,4,23626436.77,5000000.0,6373563.23,3.21,Yes
+Customers pay 2 weeks late,5,22398163.39,5000000.0,7601836.61,3.27,Yes
+Customers pay 2 weeks late,6,21188295.62,5000000.0,8811704.38,3.32,Yes
+Customers pay 2 weeks late,7,20336857.35,5000000.0,9663142.65,3.36,Yes
+Customers pay 2 weeks late,8,21664313.85,5000000.0,8335686.15,3.3,Yes
+Customers pay 2 weeks late,9,19803493.49,5000000.0,10196506.51,3.39,Yes
+Customers pay 2 weeks late,10,21030257.64,5000000.0,8969742.36,3.33,Yes
+Customers pay 2 weeks late,11,20058614.22,5000000.0,9941385.78,3.38,Yes
+Customers pay 2 weeks late,12,21425709.54,5000000.0,8574290.46,3.31,Yes
+Customers pay 2 weeks late,13,20064579.45,5000000.0,9935420.55,3.38,Yes
+Pay 2 weeks late + $8M earnout in week 8,1,24891615.38,5000000.0,5108384.62,3.15,Yes
+Pay 2 weeks late + $8M earnout in week 8,2,23494984.31,5000000.0,6505015.69,3.21,Yes
+Pay 2 weeks late + $8M earnout in week 8,3,22216540.3,5000000.0,7783459.7,3.28,Yes
+Pay 2 weeks late + $8M earnout in week 8,4,23626436.77,5000000.0,6373563.23,3.21,Yes
+Pay 2 weeks late + $8M earnout in week 8,5,22398163.39,5000000.0,7601836.61,3.27,Yes
+Pay 2 weeks late + $8M earnout in week 8,6,21188295.62,5000000.0,8811704.38,3.32,Yes
+Pay 2 weeks late + $8M earnout in week 8,7,20336857.35,5000000.0,9663142.65,3.36,Yes
+Pay 2 weeks late + $8M earnout in week 8,8,13664313.85,5000000.0,16335686.15,3.68,Yes
+Pay 2 weeks late + $8M earnout in week 8,9,11793108.87,5000000.0,18206891.13,3.77,Yes
+Pay 2 weeks late + $8M earnout in week 8,10,13009474.93,5000000.0,16990525.07,3.71,Yes
+Pay 2 weeks late + $8M earnout in week 8,11,12027419.92,5000000.0,17972580.08,3.76,Yes
+Pay 2 weeks late + $8M earnout in week 8,12,13384090.13,5000000.0,16615909.87,3.7,Yes
+Pay 2 weeks late + $8M earnout in week 8,13,12012521.4,5000000.0,17987478.6,3.76,Yes
+Lender minimum,1,10000000.0,,,,
+Lender minimum,2,10000000.0,,,,
+Lender minimum,3,10000000.0,,,,
+Lender minimum,4,10000000.0,,,,
+Lender minimum,5,10000000.0,,,,
+Lender minimum,6,10000000.0,,,,
+Lender minimum,7,10000000.0,,,,
+Lender minimum,8,10000000.0,,,,
+Lender minimum,9,10000000.0,,,,
+Lender minimum,10,10000000.0,,,,
+Lender minimum,11,10000000.0,,,,
+Lender minimum,12,10000000.0,,,,
+Lender minimum,13,10000000.0,,,,

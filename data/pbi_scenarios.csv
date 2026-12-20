@@ -1,0 +1,7 @@
+scenario,lowest_liquidity,peak_revolver,peak_net_leverage,weeks_failing,headroom_vs_minimum,sort
+Base case,25660398.96,4339601.04,3.11,0,15660398.96,1
+Collections slip 20%,18442426.84,11557573.16,3.46,0,8442426.84,2
+Stress: slip 20% + $8M earnout pulled into week 8,10390368.79,19609631.21,3.84,0,390368.7899999991,3
+Severe: slip 25% + $8M earnout in week 8,8475502.86,21524497.14,3.93,2,-1524497.1400000006,4
+Customers pay 2 weeks late,19803493.49,10196506.51,3.39,0,9803493.489999998,5
+Pay 2 weeks late + $8M earnout in week 8,11793108.87,18206891.13,3.77,0,1793108.8699999992,6

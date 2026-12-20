@@ -1,0 +1,39 @@
+table _Measures
+	lineageTag: 74cd2aec-eb3b-4d3e-b317-bcfc85dcb49a
+
+	measure 'Opening Cash' = SUM ( banks[balance_usd] )
+		formatString: \$#,0.0,,"M"
+		lineageTag: 0cce5f0c-f1f8-4d0b-beb3-5163b87ef6f0
+
+	measure 'Base Case Lowest Liquidity' = CALCULATE ( MIN ( scenarios[lowest_liquidity] ), scenarios[scenario] = "Base case" )
+		formatString: \$#,0.0,,"M"
+		lineageTag: 04a0e6f0-e35c-4085-854c-d3cd9ec57d0a
+
+	measure 'Late Pay + Earnout Headroom' = CALCULATE ( MIN ( scenarios[headroom_vs_minimum] ), scenarios[scenario] = "Pay 2 weeks late + $8M earnout in week 8" )
+		formatString: \$#,0.0,,"M"
+		lineageTag: 958f7887-22f2-486a-875c-6f5d23de7c32
+
+	measure 'Scenarios Failing Lender Tests' = CALCULATE ( COUNTROWS ( scenarios ), scenarios[weeks_failing] > 0 )
+		formatString: 0
+		lineageTag: 62bf200b-0bf7-4e75-b14b-9b98ad961074
+
+	measure 'Liquidity' = SUM ( weekly[liquidity] )
+		formatString: \$#,0.0,,"M"
+		lineageTag: d192b7e9-f335-4777-b943-3d93318b5ffc
+
+	measure 'Revolver Drawn' = SUM ( weekly[revolver_drawn] )
+		formatString: \$#,0.0,,"M"
+		lineageTag: 8a968fcc-a953-45b0-afda-12447751a21c
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: 7ebb6d16-919c-4338-a17c-b7fd12394dbe
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+	partition _Measures = calculated
+		mode: import
+		source = { "" }
+

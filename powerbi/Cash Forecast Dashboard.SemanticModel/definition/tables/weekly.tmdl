@@ -1,0 +1,60 @@
+table weekly
+	lineageTag: e02db669-2875-487d-8a53-997a0479b352
+
+	column scenario
+		dataType: string
+		lineageTag: 89df3f1c-3203-468c-bce6-3b67aedf88e1
+		summarizeBy: none
+		sourceColumn: scenario
+
+	column week
+		dataType: int64
+		lineageTag: 1f70a916-6fa7-4b2e-927c-109456d5624f
+		summarizeBy: none
+		sourceColumn: week
+
+	column liquidity
+		dataType: double
+		formatString: \$#,0.0,,"M"
+		lineageTag: b38304e5-7c11-473a-8c9d-1740dc843d9e
+		summarizeBy: none
+		sourceColumn: liquidity
+
+	column ending_cash
+		dataType: double
+		formatString: \$#,0.0,,"M"
+		lineageTag: e67dce22-ef4b-49fb-a7b3-fc7681d6dc2b
+		summarizeBy: none
+		sourceColumn: ending_cash
+
+	column revolver_drawn
+		dataType: double
+		formatString: \$#,0.0,,"M"
+		lineageTag: f2425d02-70c6-40a8-b286-c2b4b689e3ce
+		summarizeBy: none
+		sourceColumn: revolver_drawn
+
+	column net_leverage
+		dataType: double
+		formatString: 0.00"x"
+		lineageTag: c07a2977-827c-4c59-ada2-dcb50ba3f2b1
+		summarizeBy: none
+		sourceColumn: net_leverage
+
+	column passes_lender_tests
+		dataType: string
+		lineageTag: a09edc58-098c-4f1b-ac16-810c90e80ffe
+		summarizeBy: none
+		sourceColumn: passes_lender_tests
+
+	partition weekly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "pbi_weekly.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.TransformColumns(Promoted, {{"week", each if _ = "" then null else _}, {"liquidity", each if _ = "" then null else _}, {"ending_cash", each if _ = "" then null else _}, {"revolver_drawn", each if _ = "" then null else _}, {"net_leverage", each if _ = "" then null else _}}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"scenario", type text}, {"week", Int64.Type}, {"liquidity", type number}, {"ending_cash", type number}, {"revolver_drawn", type number}, {"net_leverage", type number}, {"passes_lender_tests", type text}}, "en-US")
+				in
+				    Typed
+

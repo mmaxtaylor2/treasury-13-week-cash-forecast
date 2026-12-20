@@ -1,4 +1,4 @@
-# 13-Week Cash Forecast & Debt Covenant Tracker: Methodology
+# 13-Week Cash Forecast: Methodology
 
 The full write-up behind the [README](README.md): framework, assumptions, outputs and screenshots.
 
@@ -19,12 +19,16 @@ The full write-up behind the [README](README.md): framework, assumptions, output
 
 ## Scenario Results
 
-| Scenario | Min liquidity | Peak revolver draw | Covenant status |
+| Scenario | Min liquidity | Peak revolver draw | Lender limits |
 |---|---|---|---|
 | Base case | $25.7M | $4.3M | All pass |
 | Collections slip 20% | $18.4M | $11.6M | All pass |
 | Stress: slip 20% + $8M earnout in week 8 | $10.4M | $19.6M | All pass, $0.4M of headroom |
 | Severe: slip 25% + $8M earnout in week 8 | $8.5M | $21.5M | **Liquidity breach in weeks 11 and 13** |
+| Customers pay 2 weeks late | $19.8M | $10.2M | All pass |
+| Pay 2 weeks late + $8M earnout in week 8 | $11.8M | $18.2M | All pass, $1.8M of headroom |
+
+"Pay 2 weeks late" shifts every week's collections two weeks later, so weeks 1 and 2 collect nothing and the last two weeks of invoices ($5.95M) land after the forecast window.
 
 ## Data
 

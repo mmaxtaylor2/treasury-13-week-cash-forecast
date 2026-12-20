@@ -1,0 +1,46 @@
+table banks
+	lineageTag: 658e967f-ca2d-438b-9dc8-8770b7bd44b9
+
+	column bank
+		dataType: string
+		lineageTag: 358eea21-32c5-4579-a951-5c728e5a4a1c
+		summarizeBy: none
+		sourceColumn: bank
+
+	column account
+		dataType: string
+		lineageTag: b3cd52e9-d7e6-4af7-b5d1-e1cd577f8da0
+		summarizeBy: none
+		sourceColumn: account
+
+	column currency
+		dataType: string
+		lineageTag: 9ec658a5-9171-42bd-a930-7eb096511461
+		summarizeBy: none
+		sourceColumn: currency
+
+	column balance_local
+		dataType: double
+		formatString: #,0
+		lineageTag: 8a97210f-0d3b-4210-9739-eab70f0655b8
+		summarizeBy: none
+		sourceColumn: balance_local
+
+	column balance_usd
+		dataType: double
+		formatString: \$#,0.0,,"M"
+		lineageTag: 80fb1990-bbf8-4b2a-8e1a-12584dab2107
+		summarizeBy: none
+		sourceColumn: balance_usd
+
+	partition banks = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "pbi_banks.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Blanks = Table.TransformColumns(Promoted, {{"balance_local", each if _ = "" then null else _}, {"balance_usd", each if _ = "" then null else _}}),
+				    Typed = Table.TransformColumnTypes(Blanks, {{"bank", type text}, {"account", type text}, {"currency", type text}, {"balance_local", type number}, {"balance_usd", type number}}, "en-US")
+				in
+				    Typed
+
