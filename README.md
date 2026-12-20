@@ -2,6 +2,8 @@
 
 **Skills:** Python (pandas) · Streamlit · Power BI (DAX) · cash forecasting · liquidity management · scenario analysis
 
+**Keywords:** Cash forecasting · Liquidity management · Revolving credit facility · Debt compliance · Stress testing
+
 **[Live app](https://treasury-13-week-cash-forecast.streamlit.app/)**: run your own stress test in the browser.
 
 I built a weekly treasury forecast for a simulated company with $12.1M of cash across 5 bank accounts, a $25M credit line, and an $8M acquisition earnout coming due. It rolls cash forward 13 weeks, draws or repays the credit line to hold a $5M cash floor, and checks the lender's limits every week, including a $10M minimum liquidity.
