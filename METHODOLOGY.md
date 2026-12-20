@@ -69,10 +69,10 @@ This repo combines three of my earlier treasury projects into one workflow:
 - [Liquidity-Management-System](https://github.com/mmaxtaylor2/Liquidity-Management-System): 13-week cash view
 - [Revolving-Credit-Facility](https://github.com/mmaxtaylor2/Revolving-Credit-Facility---Interest-Rate-Exposure-Model): revolver draw and interest mechanics
 
-Here they run as a single forecast, so a cash shortfall flows straight through to revolver usage and covenant tests, the way a treasury team actually looks at it.
+Here they run as a single forecast, so a cash shortfall flows straight through to revolver usage and the lender tests, the way a treasury team actually looks at it.
 
 ## Caveats
 
-- LTM EBITDA and interest are held flat over the 13 weeks. A real covenant test would roll the trailing window quarterly.
+- LTM EBITDA and interest are held flat over the 13 weeks. A real lender test would roll the trailing window quarterly.
 - Revolver interest uses a flat SOFR rate with no forward curve.
 - Company data is simulated, so read the results as a demonstration of the method, not as a view on any real company.
