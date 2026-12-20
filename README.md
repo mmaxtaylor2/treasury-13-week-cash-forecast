@@ -1,8 +1,6 @@
 # 13-Week Cash Forecast
 
-**Skills:** Python (pandas) · Streamlit · Power BI (DAX) · cash forecasting · liquidity management · scenario analysis
-
-**Keywords:** Cash forecasting · Liquidity management · Revolving credit facility · Debt compliance · Stress testing
+**Skills:** Python (pandas) · Streamlit · Power BI (DAX) · cash forecasting · liquidity management · scenario analysis · revolving credit facility · debt compliance · stress testing
 
 **[Live app](https://treasury-13-week-cash-forecast.streamlit.app/)**: run your own stress test in the browser.
 
