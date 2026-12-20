@@ -68,4 +68,20 @@ This repo merges three earlier projects into one workflow: [Corporate Treasury D
 
 Formulas, data files and caveats: [METHODOLOGY.md](METHODOLOGY.md)
 
+## Pipeline
+
+```mermaid
+flowchart LR
+    A["Bank balances<br/>+ FX rates"] --> C["forecast.py<br/>13-week roll-forward"]
+    B["Weekly cash flows<br/>+ credit line terms"] --> C
+    C --> D{"Below $5M<br/>cash floor?"}
+    D -->|yes| E["Draw revolver"]
+    D -->|no| F["Repay revolver"]
+    E --> G{"Lender tests<br/>every week"}
+    F --> G
+    G --> H["6 stress scenarios"]
+    H --> I["Streamlit app"]
+    H --> J["export_powerbi.py"] --> K["Power BI<br/>2 pages"]
+```
+
 **Skills:** treasury · 13-week cash forecasting · liquidity management · revolving credit · scenario analysis · Python · Streamlit · Power BI
