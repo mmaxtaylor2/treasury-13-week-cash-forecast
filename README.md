@@ -4,6 +4,8 @@
 
 A weekly treasury forecast for a simulated company with a $25M revolving credit line. It rolls cash forward 13 weeks, draws or repays the credit line to hold a $5M cash floor, and tests the lender's limits every week.
 
+**Tools:** Python (pandas) · Streamlit · Power BI (DAX)
+
 ![Liquidity by scenario](assets/liquidity_by_scenario.svg)
 
 ## The Story (STAR)
@@ -52,7 +54,7 @@ streamlit run app.py
 
 - **Lender limits** (the loan's covenants): net leverage at or below 4.0x, interest coverage at or above 2.5x, liquidity at or above $10M
 - **Data:** SOFR is real (FRED, Dec 2026). The company itself is simulated.
-- **Power BI:** project in `powerbi/` (2 pages: liquidity outlook and scenario comparison). Screenshots will be added once it's opened in Power BI Desktop.
+- **Power BI:** project in `powerbi/` (2 pages: liquidity outlook and scenario comparison). Open the `.pbip` in Power BI Desktop and refresh.
 
 This repo merges three earlier projects into one workflow: [Corporate Treasury Dashboard](https://github.com/mmaxtaylor2/Corporate-Treasury-Command-Dashboard), [Liquidity Management System](https://github.com/mmaxtaylor2/Liquidity-Management-System) and [Revolver Interest Rate Model](https://github.com/mmaxtaylor2/Revolving-Credit-Facility---Interest-Rate-Exposure-Model).
 
