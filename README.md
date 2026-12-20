@@ -35,6 +35,14 @@ A weekly treasury forecast for a simulated company with a $25M revolving credit 
 - **The earnout is the swing factor.** Any collections problem plus an early earnout pushes liquidity within $2M of the lender minimum.
 - **The decision:** negotiate the earnout's timing, or line up a collections push before week 8.
 
+## Dashboard
+
+Dashboard preview, drawn from the same data and measures as the Power BI report in [`powerbi/`](powerbi/).
+
+![Liquidity outlook](powerbi/screenshots/1_liquidity_outlook.png)
+
+![Scenarios](powerbi/screenshots/2_scenarios.png)
+
 ## What the Forecast Changes
 
 | Question | Without it | With it |
