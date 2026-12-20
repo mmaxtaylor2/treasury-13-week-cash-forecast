@@ -152,7 +152,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Only the 25% collections shortfall plus the early earnout breaks the $10M lender minimum (weeks 11 and 13)'"
+                  "Value": "'Only the severe case breaks the $10M lender minimum'"
                 }
               }
             },

@@ -80,7 +80,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Late payments alone are fine; add an early $8M earnout and liquidity falls to $1.8M above the lender minimum'"
+                  "Value": "'Late payments plus an early earnout leave just $1.8M of headroom'"
                 }
               }
             },
