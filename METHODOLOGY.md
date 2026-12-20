@@ -4,14 +4,14 @@ The full write-up behind the [README](README.md): framework, assumptions, output
 
 ## Business Question
 
-> Do we have enough liquidity to get through the next quarter, and which shock would push us into a covenant breach?
+> Do we have enough liquidity to get through the next quarter, and which shock would push us below the lender's limits?
 
 ## What the Model Does
 
 1. **Consolidates cash.** Bank balances are pulled across accounts and currencies, and EUR and GBP are converted to USD (`data/bank_balances.csv`, `data/fx_rates.csv`).
 2. **Rolls cash weekly.** Each week, receipts (customer collections) are netted against disbursements (payroll, vendors, rent, taxes, capex, the earnout) (`data/weekly_cash_flows.csv`).
 3. **Runs the revolver automatically.** If cash would fall below the $5M operating floor, the model draws on the revolver. Excess cash repays it. Interest accrues weekly at SOFR + 275 bps.
-4. **Tests covenants every week:**
+4. **Tests the lender limits every week:**
    - Net leverage = (term loan + revolver − cash) / LTM EBITDA, max **4.0x**
    - Interest coverage = LTM EBITDA / LTM interest, min **2.5x**
    - Liquidity = cash + undrawn revolver, min **$10M**
@@ -45,7 +45,7 @@ python src/forecast.py        # writes data/forecast_output.csv
 streamlit run app.py          # interactive stress test
 ```
 
-In the app, move the collections haircut and the surprise outflow sliders. The app shows the liquidity path, the revolver balance and the first week any covenant breaks.
+In the app, move the collections haircut and the surprise outflow sliders. The app shows the liquidity path, the revolver balance and the first week any lender limit breaks.
 
 ## Project Structure
 
@@ -54,9 +54,9 @@ data/
   bank_balances.csv            accounts by bank and currency
   fx_rates.csv                 EUR and GBP to USD
   weekly_cash_flows.csv        13 weeks of receipts and disbursements
-  facility_and_covenants.csv   revolver terms, SOFR, covenant thresholds
+  facility_and_covenants.csv   revolver terms, SOFR, lender limit thresholds
   forecast_output.csv          model output for all four scenarios
-src/forecast.py                forecast and covenant engine
+src/forecast.py                forecast and lender-limit engine
 app.py                         Streamlit stress-test app
 assets/                        charts
 ```

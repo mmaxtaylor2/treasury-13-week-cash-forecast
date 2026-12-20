@@ -11,9 +11,9 @@ I built a weekly treasury forecast for a simulated company with $12.1M of cash a
 **What I found**
 - In the base case, liquidity never drops below $25.7M.
 - Customers paying two weeks late costs $5.95M of collections inside the quarter, and the credit line absorbs it.
-- The earnout is the swing factor: late payments plus an earnout pulled into week 8 leaves only $1.8M above the lender minimum.
+- The earnout matters most. Late payments plus an earnout pulled into week 8 leaves only $1.8M above the lender minimum.
 - Only the severe case (collections 25% short plus the early earnout) breaks the minimum, in weeks 11 and 13.
-- The takeaway: negotiate the earnout's timing, or line up a collections push before week 8.
+- So the move is to push back the earnout's timing, or start a collections push before week 8.
 
 ![Scenarios](powerbi/screenshots/2_scenarios.png)
 
